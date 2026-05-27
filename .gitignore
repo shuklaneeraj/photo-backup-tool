@@ -1,0 +1,12 @@
+# Local progress data and logs
+progress.json
+progress_old.json
+server.log
+clean_media.sh
+clean_media.sh.tmp
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
+Thumbs.db
